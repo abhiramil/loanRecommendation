@@ -102,7 +102,7 @@ if st.button("Evaluate Loan Application", type="primary", use_container_width=Tr
     approval_probability = probabilities[1] 
     
     # Display the calculated risk percentage 
-    st.write(f"**Calculated Default Risk:** {approval_probability*100:.1f}%")
+    st.write(f"**Calculated Approval Rate:** {approval_probability*100:.1f}%")
     
     # Apply business threshold logic (overriding the rigid 50% default)
     if approval_probability >= 0.10:
