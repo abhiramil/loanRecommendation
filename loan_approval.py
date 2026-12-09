@@ -24,7 +24,7 @@ def load_model():
 model = load_model()
 
 st.title("Loan Applicant Scoring Dashboard")
-st.write("BUS 458 Interactive Decision Tool")
+st.write("BUS 458 Interactive Decision Tool for loans\nBy: Abhirami Archana Linesh")
 st.divider()
 
 # ---------------------------------------------------------
